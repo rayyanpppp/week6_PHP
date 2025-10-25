@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login Page</title>
+
+    <style>
+        /* Mengatur tampilan dasar halaman */
+        
+        body {
+            font-family: Arial, sans-serif;
+            /* jenis huruf */
+            background: url('kapalsore.jpg') no-repeat center center fixed;
+            /* gambar background */
+            background-size: cover;
+            /* gambar menyesuaikan ukuran layar */
+            height: 100vh;
+            /* tinggi halaman 100% layar */
+            margin: 0;
+            /* hilangkan jarak tepi */
+            display: flex;
+            /* gunakan flexbox untuk posisi tengah */
+            justify-content: center;
+            /* posisikan ke tengah horizontal */
+            align-items: center;
+            /* posisikan ke tengah vertikal */
+        }
+        /* Kotak utama login */
+        
+        .login-box {
+            background: rgba(255, 255, 255, 0.9);
+            /* warna putih semi transparan */
+            padding: 40px 35px;
+            /* jarak dalam kotak */
+            border-radius: 12px;
+            /* sudut membulat */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            /* bayangan kotak */
+            width: 320px;
+            /* lebar kotak */
+        }
+        /* Judul "Login" */
+        
+        h2 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        /* Label untuk setiap input */
+        
+        label {
+            display: block;
+            /* tampil satu baris penuh */
+            text-align: left;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #444;
+        }
+        /* Style untuk input username dan password */
+        
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            /* lebar penuh dalam kotak */
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            /* agar padding tidak menambah lebar */
+            font-size: 14px;
+        }
+        /* Warna placeholder pada password */
+        
+        input[type="password"]::placeholder {
+            color: #999;
+        }
+        /* Tombol "Masuk" */
+        
+        button {
+            background: #1e90ff;
+            /* warna biru */
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 15px;
+            transition: background 0.3s;
+            /* efek transisi saat hover */
+        }
+        /* Efek hover tombol */
+        
+        button:hover {
+            background: #007acc;
+        }
+        /* Paragraf kecil di bawah form */
+        
+        p {
+            margin-top: 15px;
+            color: #666;
+            text-align: center;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Kotak login -->
+    <div class="login-box">
+        <h2>Login</h2>
+
+        <!-- Form input username & password -->
+        <form action="login.php" method="POST">
+            <!-- Input username -->
+            <label for="username">Username</label>
+            <input type="text" name="username" id="username" placeholder="Masukkan Username" required>
+
+            <!-- Input password -->
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" placeholder="Minimal 6 karakter" minlength="6" required>
+
+            <!-- Tombol kirim -->
+            <button type="submit">Masuk</button>
+        </form>
+    </div>
+</body>
+
+</html>
